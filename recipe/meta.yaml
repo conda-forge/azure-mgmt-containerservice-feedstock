@@ -1,5 +1,5 @@
 {% set name = "azure-mgmt-containerservice" %}
-{% set version = "41.9.0" %}
+{% set version = "41.10.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: d25e432b8c40b138edd3744e182419b0bdfeaccfe9476c4aba7373f1a22f8292
+  sha256: a4113f10645d7af436b17b4f0d64ec7af1123d3627e242ceb2b08479546bc9b3
 
 build:
   noarch: python
